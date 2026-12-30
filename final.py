@@ -476,5 +476,3 @@ fig_bottom_products.update_traces(
 )
 
 st.plotly_chart(fig_bottom_products, use_container_width=True)
-
-
