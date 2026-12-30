@@ -52,7 +52,7 @@ Superstore-Sales-Analysis/
 **1. Clone the repository**
 
 ```bash
-git clone github.com/hetuljyoti237-max/python-project
+git clone (https://github.com/hetuljyoti237-max/superstore-sales-analytics.git)
 cd Superstore-Sales-Analysis
 ```
 
